@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiss ka sakin ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap');
+
+        /* FIXES THE BLUE HIGHLIGHT ON MOBILE */
+        * {
+            -webkit-tap-highlight-color: transparent;
+            outline: none;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #ffdde1;
+            background: linear-gradient(135deg, #ee9ca7 0%, #ffdde1 100%);
+            font-family: 'Quicksand', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            /* Prevents weird selection while clicking for hearts */
+            user-select: none; 
+        }
+
+        /* The Envelope Container */
+        #envelope-wrapper {
+            perspective: 1000px;
+            transition: all 1s ease;
+        }
+
+        .envelope {
+            width: 280px;
+            height: 180px;
+            background: #d81b60;
+            position: relative;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .envelope::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 0;
+            height: 0;
+            border-left: 140px solid transparent;
+            border-right: 140px solid transparent;
+            border-top: 90px solid #ad1457;
+            transform-origin: top;
+            z-index: 2;
+        }
+
+        .envelope-text {
+            color: white;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.5rem;
+            z-index: 1;
+            margin-top: 20px;
+        }
+
+        /* The Letter */
+        #letter-main {
+            display: none;
+            width: 85%;
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.1);
+            border: 8px double #ffafbd;
+            animation: slideUp 0.8s ease-out;
+            user-select: text; /* Allows her to select the text letter */
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d81b60;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .content {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            color: #333;
+            font-size: 1rem;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 999;
+            font-size: 24px;
+            animation: fly 1s ease-out forwards;
+        }
+
+        @keyframes fly {
+            0% { transform: translate(0, 0) scale(1); opacity: 1; }
+            100% { transform: translate(var(--x), var(--y)) scale(0); opacity: 0; }
+        }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body onclick="createBurst(event)">
+
+    <div id="envelope-wrapper" onclick="openLetter()">
+        <div class="envelope">
+            <div class="envelope-text">Tap to Open ❤️</div>
+        </div>
+    </div>
+
+    <div id="letter-main">
+        <h1>Halur Bibikuu</h1>
+        <div class="content">HELLO MY BABY, TROPA, BEBI, BEH, ETC!!!!! Same design uli, di ko napaltan kasi gabi na😔😔😔. I hope you're doing fine while reading this po, and kung binabasa mo'to sa harapan ko rn, exit naaaaa!!😡😡😡😡😡. In all seriousness pooo, I hope you're doing and feeling great right now especially sa bigay ko sauuuu (no clues baka magkamali nanaman ako ng send sa gmail, spoilers nanaman). I won't make this about our relationship poooo, I know things were hard for the two of us, especially sayo. Pero I'm ready pong ligawan ka uli, I know na pursigido akong ma-win back ka pooo. And if you may din po, let this serve as my permission to do so:)). You may tell me the answer po afterrrr. Ayoko pong mag start ako ng ganon without you ever knowing, I might expect things pero wala namang clarification and declaration on your part. I want it to be mutual for the two of us, that we're starting anew:).
+
+Pero to keep things light poo, let's pivot to something else nalang. I want to congratulate you po againn, especially sa with honors mong achievement!!! You fully deserve it, sobrang deserve mo ng parangal na yon. Congratulations din on pushing through po sa PR2! You did great on that part po and your efforts po doon is super appreciated. And kahit papano rin po thank you for including me in those tasks, thank you for letting me help you po na matapos yonn. Thankyou po for giving me the chance ibigay 'to sayo. Babawi at babawi po talaga ako sayo baby, I've devoted myself ever since to do so. 
+
+Pinapangarap ko pang makuha ng anak natin mga mata mo, mamamatay ibang kukuha nan sayo. ems, pero yon poo, I'm serious sa panliligaw uli sayo. Kung sa ganitong pamamaraan, malalaman mo ng buong buo worth mo di lamang para sakin, pero para rin sa sarili mo:). I hope you enjoyed the food poo, sorry if this message was too short, I'm currently writing this at 11:24 po HAHAAHAHAHAHAHAHAHAH GOBAS NA. 
+
+Thank you for staying with me, lalo na sa mga times na I really need you. Sobrang appreciate kopo yon, sobrang sobra. Ayon poooo I hope you liked itttt. And dw dinn, I had money saved naman kaya di rin ako talaga naubusan on this part. I know na you might feel guilty sa ganon, and I'll make sure naman to leave things for myself dinnn. And ikaw din poo, never settle for less, always leave yourself some leverage. Palagi mopong tatandaan worth mo baby, you are worth ng sobra sobra not only for me but I hope you know that for yourself as well:). Palagi mopong tatandaan na nandirito lang ako, no matter the relationship status. Wag mopong kakalimutan maging proud sa sarili mo at sa mga na-achieve mo. 
+
+Wag mo sila pansin yung mga nangheheget sayu pababa, kahit anong gawin nila, you always come up on top. Keep being you po, keep being the way you are and the uniqueness of it. Yun lang puuu, I'll extend this sa umaga. I need to sleep na rin ih:(. Pero yon, thank you baby, I love you so so so so much. I will always do. ILOVEYOUUUU💋💋💋💋💋</div>
+    </div>
+
+    <script>
+        function openLetter() {
+            document.getElementById('envelope-wrapper').classList.add('hidden');
+            document.getElementById('letter-main').style.display = 'block';
+            window.scrollTo(0,0);
+        }
+
+        function createBurst(e) {
+            // Support both mouse and touch events
+            const xPos = e.clientX || (e.touches && e.touches[0].clientX);
+            const yPos = e.clientY || (e.touches && e.touches[0].clientY);
+
+            const hearts = ['❤️', '💖', '💕', '💗', '💘'];
+            for (let i = 0; i < 6; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                
+                const x = (Math.random() - 0.5) * 200;
+                const y = (Math.random() - 0.5) * 200;
+                
+                particle.style.setProperty('--x', `${x}px`);
+                particle.style.setProperty('--y', `${y}px`);
+                particle.style.left = xPos + 'px';
+                particle.style.top = yPos + 'px';
+                
+                document.body.appendChild(particle);
+                
+                setTimeout(() => {
+                    particle.remove();
+                }, 1000);
+            }
+        }
+    </script>
+</body>
+</html>
